@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "simulated": true,
+  "topic": "inventory",
+  "partition": 1,
+  "consumer": {
+    "group": "inventory-readers",
+    "start_target_offset": 0
+  },
+  "source": {
+    "start_offset": 0,
+    "end_offset": 6,
+    "epochs": [
+      {
+        "epoch": 0,
+        "start_offset": 0
+      }
+    ],
+    "records": [
+      {
+        "offset": 0,
+        "epoch": 0,
+        "key": "inv-0",
+        "payload": "payload-inv-0"
+      },
+      {
+        "offset": 1,
+        "epoch": 0,
+        "key": "inv-1",
+        "payload": "payload-inv-1"
+      },
+      {
+        "offset": 2,
+        "epoch": 0,
+        "key": "inv-2",
+        "payload": "payload-inv-2"
+      },
+      {
+        "offset": 3,
+        "epoch": 0,
+        "key": "inv-3",
+        "payload": "payload-inv-3"
+      },
+      {
+        "offset": 4,
+        "epoch": 0,
+        "key": "inv-4",
+        "payload": "payload-inv-4"
+      },
+      {
+        "offset": 5,
+        "epoch": 0,
+        "key": "inv-5",
+        "payload": "payload-inv-5"
+      }
+    ]
+  },
+  "target": {
+    "start_offset": 0,
+    "end_offset": 6,
+    "records": [
+      {
+        "offset": 0,
+        "origin_source_offset": 0,
+        "origin_epoch": 0,
+        "key": "inv-0",
+        "payload": "payload-inv-0"
+      },
+      {
+        "offset": 1,
+        "origin_source_offset": 1,
+        "origin_epoch": 0,
+        "key": "inv-1",
+        "payload": "payload-inv-1"
+      },
+      {
+        "offset": 2,
+        "origin_source_offset": 2,
+        "origin_epoch": 0,
+        "key": "inv-2",
+        "payload": "payload-inv-2"
+      },
+      {
+        "offset": 3,
+        "origin_source_offset": 3,
+        "origin_epoch": 0,
+        "key": "inv-3",
+        "payload": "payload-inv-3"
+      },
+      {
+        "offset": 4,
+        "origin_source_offset": 4,
+        "origin_epoch": 0,
+        "key": "inv-4",
+        "payload": "payload-inv-4"
+      },
+      {
+        "offset": 5,
+        "origin_source_offset": 5,
+        "origin_epoch": 0,
+        "key": "inv-5",
+        "payload": "payload-inv-5"
+      }
+    ]
+  },
+  "replication": {
+    "state": "caught_up",
+    "fetch_source_offset": 6,
+    "applied_source_offset": 5,
+    "applied_target_offset": 5
+  },
+  "checkpoints": [
+    {
+      "id": "cp-inv-early",
+      "source_offset": 4,
+      "target_offset": 4,
+      "source_epoch": 0,
+      "committed_at": "2026-12-05T03:00:00+08:00"
+    },
+    {
+      "id": "cp-inv-dup-a",
+      "source_offset": 6,
+      "target_offset": 6,
+      "source_epoch": 0,
+      "committed_at": "2026-12-05T03:05:00+08:00"
+    },
+    {
+      "id": "cp-inv-dup-b",
+      "source_offset": 6,
+      "target_offset": 6,
+      "source_epoch": 0,
+      "committed_at": "2026-12-05T03:07:00+08:00"
+    },
+    {
+      "id": "cp-inv-dup-c",
+      "source_offset": 6,
+      "target_offset": 6,
+      "source_epoch": 0,
+      "committed_at": "2026-12-05T03:09:00+08:00"
+    }
+  ],
+  "switch_events": []
+}

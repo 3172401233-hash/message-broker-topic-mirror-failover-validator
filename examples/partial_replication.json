@@ -1,0 +1,159 @@
+{
+  "schema_version": "1.0",
+  "simulated": true,
+  "topic": "payments",
+  "partition": 3,
+  "consumer": {
+    "group": "payment-mirror-readers",
+    "start_target_offset": 0
+  },
+  "source": {
+    "start_offset": 0,
+    "end_offset": 10,
+    "epochs": [
+      {
+        "epoch": 2,
+        "start_offset": 0
+      }
+    ],
+    "records": [
+      {
+        "offset": 0,
+        "epoch": 2,
+        "key": "pay-0",
+        "payload": "payload-pay-0"
+      },
+      {
+        "offset": 1,
+        "epoch": 2,
+        "key": "pay-1",
+        "payload": "payload-pay-1"
+      },
+      {
+        "offset": 2,
+        "epoch": 2,
+        "key": "pay-2",
+        "payload": "payload-pay-2"
+      },
+      {
+        "offset": 3,
+        "epoch": 2,
+        "key": "pay-3",
+        "payload": "payload-pay-3"
+      },
+      {
+        "offset": 4,
+        "epoch": 2,
+        "key": "pay-4",
+        "payload": "payload-pay-4"
+      },
+      {
+        "offset": 5,
+        "epoch": 2,
+        "key": "pay-5",
+        "payload": "payload-pay-5"
+      },
+      {
+        "offset": 6,
+        "epoch": 2,
+        "key": "pay-6",
+        "payload": "payload-pay-6"
+      },
+      {
+        "offset": 7,
+        "epoch": 2,
+        "key": "pay-7",
+        "payload": "payload-pay-7"
+      },
+      {
+        "offset": 8,
+        "epoch": 2,
+        "key": "pay-8",
+        "payload": "payload-pay-8"
+      },
+      {
+        "offset": 9,
+        "epoch": 2,
+        "key": "pay-9",
+        "payload": "payload-pay-9"
+      }
+    ]
+  },
+  "target": {
+    "start_offset": 0,
+    "end_offset": 7,
+    "records": [
+      {
+        "offset": 0,
+        "origin_source_offset": 0,
+        "origin_epoch": 2,
+        "key": "pay-0",
+        "payload": "payload-pay-0"
+      },
+      {
+        "offset": 1,
+        "origin_source_offset": 1,
+        "origin_epoch": 2,
+        "key": "pay-1",
+        "payload": "payload-pay-1"
+      },
+      {
+        "offset": 2,
+        "origin_source_offset": 2,
+        "origin_epoch": 2,
+        "key": "pay-2",
+        "payload": "payload-pay-2"
+      },
+      {
+        "offset": 3,
+        "origin_source_offset": 3,
+        "origin_epoch": 2,
+        "key": "pay-3",
+        "payload": "payload-pay-3"
+      },
+      {
+        "offset": 4,
+        "origin_source_offset": 4,
+        "origin_epoch": 2,
+        "key": "pay-4",
+        "payload": "payload-pay-4"
+      },
+      {
+        "offset": 5,
+        "origin_source_offset": 5,
+        "origin_epoch": 2,
+        "key": "pay-5",
+        "payload": "payload-pay-5"
+      },
+      {
+        "offset": 6,
+        "origin_source_offset": 6,
+        "origin_epoch": 2,
+        "key": "pay-6",
+        "payload": "payload-pay-6"
+      }
+    ]
+  },
+  "replication": {
+    "state": "interrupted",
+    "fetch_source_offset": 7,
+    "applied_source_offset": 6,
+    "applied_target_offset": 6,
+    "interruption": {
+      "at_source_offset": 7,
+      "reason": "模拟批量拉取过程中连接重置；批次起点 7 尚未追加，src6 属于上一批并已落盘",
+      "partial_batch": true,
+      "resumable": true
+    }
+  },
+  "checkpoints": [
+    {
+      "id": "cp-partial-1",
+      "source_offset": 7,
+      "target_offset": 7,
+      "source_epoch": 2,
+      "committed_at": "2026-12-05T02:00:00+08:00"
+    }
+  ],
+  "switch_events": []
+}

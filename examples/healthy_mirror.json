@@ -1,0 +1,174 @@
+{
+  "schema_version": "1.0",
+  "simulated": true,
+  "topic": "orders",
+  "partition": 0,
+  "consumer": {
+    "group": "mirror-readers",
+    "start_target_offset": 0
+  },
+  "source": {
+    "start_offset": 0,
+    "end_offset": 10,
+    "epochs": [
+      {
+        "epoch": 0,
+        "start_offset": 0
+      }
+    ],
+    "records": [
+      {
+        "offset": 0,
+        "epoch": 0,
+        "key": "order-0",
+        "payload": "payload-order-0"
+      },
+      {
+        "offset": 1,
+        "epoch": 0,
+        "key": "order-1",
+        "payload": "payload-order-1"
+      },
+      {
+        "offset": 2,
+        "epoch": 0,
+        "key": "order-2",
+        "payload": "payload-order-2"
+      },
+      {
+        "offset": 3,
+        "epoch": 0,
+        "key": "order-3",
+        "payload": "payload-order-3"
+      },
+      {
+        "offset": 4,
+        "epoch": 0,
+        "key": "order-4",
+        "payload": "payload-order-4"
+      },
+      {
+        "offset": 5,
+        "epoch": 0,
+        "key": "order-5",
+        "payload": "payload-order-5"
+      },
+      {
+        "offset": 6,
+        "epoch": 0,
+        "key": "order-6",
+        "payload": "payload-order-6"
+      },
+      {
+        "offset": 7,
+        "epoch": 0,
+        "key": "order-7",
+        "payload": "payload-order-7"
+      },
+      {
+        "offset": 8,
+        "epoch": 0,
+        "key": "order-8",
+        "payload": "payload-order-8"
+      },
+      {
+        "offset": 9,
+        "epoch": 0,
+        "key": "order-9",
+        "payload": "payload-order-9"
+      }
+    ]
+  },
+  "target": {
+    "start_offset": 0,
+    "end_offset": 10,
+    "records": [
+      {
+        "offset": 0,
+        "origin_source_offset": 0,
+        "origin_epoch": 0,
+        "key": "order-0",
+        "payload": "payload-order-0"
+      },
+      {
+        "offset": 1,
+        "origin_source_offset": 1,
+        "origin_epoch": 0,
+        "key": "order-1",
+        "payload": "payload-order-1"
+      },
+      {
+        "offset": 2,
+        "origin_source_offset": 2,
+        "origin_epoch": 0,
+        "key": "order-2",
+        "payload": "payload-order-2"
+      },
+      {
+        "offset": 3,
+        "origin_source_offset": 3,
+        "origin_epoch": 0,
+        "key": "order-3",
+        "payload": "payload-order-3"
+      },
+      {
+        "offset": 4,
+        "origin_source_offset": 4,
+        "origin_epoch": 0,
+        "key": "order-4",
+        "payload": "payload-order-4"
+      },
+      {
+        "offset": 5,
+        "origin_source_offset": 5,
+        "origin_epoch": 0,
+        "key": "order-5",
+        "payload": "payload-order-5"
+      },
+      {
+        "offset": 6,
+        "origin_source_offset": 6,
+        "origin_epoch": 0,
+        "key": "order-6",
+        "payload": "payload-order-6"
+      },
+      {
+        "offset": 7,
+        "origin_source_offset": 7,
+        "origin_epoch": 0,
+        "key": "order-7",
+        "payload": "payload-order-7"
+      },
+      {
+        "offset": 8,
+        "origin_source_offset": 8,
+        "origin_epoch": 0,
+        "key": "order-8",
+        "payload": "payload-order-8"
+      },
+      {
+        "offset": 9,
+        "origin_source_offset": 9,
+        "origin_epoch": 0,
+        "key": "order-9",
+        "payload": "payload-order-9"
+      }
+    ]
+  },
+  "replication": {
+    "state": "caught_up",
+    "fetch_source_offset": 10,
+    "applied_source_offset": 9,
+    "applied_target_offset": 9
+  },
+  "checkpoints": [
+    {
+      "id": "cp-healthy-1",
+      "source_offset": 10,
+      "target_offset": 10,
+      "source_epoch": 0,
+      "committed_at": "2026-12-05T01:00:00+08:00"
+    }
+  ],
+  "switch_events": []
+}

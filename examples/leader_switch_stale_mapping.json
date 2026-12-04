@@ -1,0 +1,242 @@
+{
+  "schema_version": "1.0",
+  "simulated": true,
+  "topic": "orders",
+  "partition": 0,
+  "consumer": {
+    "group": "mirror-readers-replay",
+    "start_target_offset": 0
+  },
+  "source": {
+    "start_offset": 0,
+    "end_offset": 12,
+    "epochs": [
+      {
+        "epoch": 0,
+        "start_offset": 0
+      },
+      {
+        "epoch": 1,
+        "start_offset": 8
+      }
+    ],
+    "records": [
+      {
+        "offset": 0,
+        "epoch": 0,
+        "key": "order-0",
+        "payload": "old-order-0"
+      },
+      {
+        "offset": 1,
+        "epoch": 0,
+        "key": "order-1",
+        "payload": "old-order-1"
+      },
+      {
+        "offset": 2,
+        "epoch": 0,
+        "key": "order-2",
+        "payload": "old-order-2"
+      },
+      {
+        "offset": 3,
+        "epoch": 0,
+        "key": "order-3",
+        "payload": "old-order-3"
+      },
+      {
+        "offset": 4,
+        "epoch": 0,
+        "key": "order-4",
+        "payload": "old-order-4"
+      },
+      {
+        "offset": 5,
+        "epoch": 0,
+        "key": "order-5",
+        "payload": "old-order-5"
+      },
+      {
+        "offset": 6,
+        "epoch": 0,
+        "key": "order-6",
+        "payload": "old-order-6"
+      },
+      {
+        "offset": 7,
+        "epoch": 0,
+        "key": "order-7",
+        "payload": "old-order-7"
+      },
+      {
+        "offset": 8,
+        "epoch": 1,
+        "key": "order-8",
+        "payload": "new-order-8"
+      },
+      {
+        "offset": 9,
+        "epoch": 1,
+        "key": "order-9",
+        "payload": "new-order-9"
+      },
+      {
+        "offset": 10,
+        "epoch": 1,
+        "key": "order-10",
+        "payload": "new-order-10"
+      },
+      {
+        "offset": 11,
+        "epoch": 1,
+        "key": "order-11",
+        "payload": "new-order-11"
+      }
+    ]
+  },
+  "target": {
+    "start_offset": 0,
+    "end_offset": 14,
+    "records": [
+      {
+        "offset": 0,
+        "origin_source_offset": 0,
+        "origin_epoch": 0,
+        "key": "order-0",
+        "payload": "old-payload-order-0"
+      },
+      {
+        "offset": 1,
+        "origin_source_offset": 1,
+        "origin_epoch": 0,
+        "key": "order-1",
+        "payload": "old-payload-order-1"
+      },
+      {
+        "offset": 2,
+        "origin_source_offset": 2,
+        "origin_epoch": 0,
+        "key": "order-2",
+        "payload": "old-payload-order-2"
+      },
+      {
+        "offset": 3,
+        "origin_source_offset": 3,
+        "origin_epoch": 0,
+        "key": "order-3",
+        "payload": "old-payload-order-3"
+      },
+      {
+        "offset": 4,
+        "origin_source_offset": 4,
+        "origin_epoch": 0,
+        "key": "order-4",
+        "payload": "old-payload-order-4"
+      },
+      {
+        "offset": 5,
+        "origin_source_offset": 5,
+        "origin_epoch": 0,
+        "key": "order-5",
+        "payload": "old-payload-order-5"
+      },
+      {
+        "offset": 6,
+        "origin_source_offset": 6,
+        "origin_epoch": 0,
+        "key": "order-6",
+        "payload": "old-payload-order-6"
+      },
+      {
+        "offset": 7,
+        "origin_source_offset": 7,
+        "origin_epoch": 0,
+        "key": "order-7",
+        "payload": "old-payload-order-7"
+      },
+      {
+        "offset": 8,
+        "origin_source_offset": 8,
+        "origin_epoch": 0,
+        "key": "order-8",
+        "payload": "old-payload-order-8"
+      },
+      {
+        "offset": 9,
+        "origin_source_offset": 9,
+        "origin_epoch": 0,
+        "key": "order-9",
+        "payload": "old-payload-order-9"
+      },
+      {
+        "offset": 10,
+        "origin_source_offset": 10,
+        "origin_epoch": 0,
+        "key": "order-10",
+        "payload": "old-payload-order-10"
+      },
+      {
+        "offset": 11,
+        "origin_source_offset": 8,
+        "origin_epoch": 1,
+        "key": "order-8",
+        "payload": "new-payload-order-8"
+      },
+      {
+        "offset": 12,
+        "origin_source_offset": 9,
+        "origin_epoch": 1,
+        "key": "order-9",
+        "payload": "new-payload-order-9"
+      },
+      {
+        "offset": 13,
+        "origin_source_offset": 8,
+        "origin_epoch": 1,
+        "key": "order-8",
+        "payload": "new-payload-order-8"
+      }
+    ]
+  },
+  "replication": {
+    "state": "running",
+    "fetch_source_offset": 12
+  },
+  "checkpoints": [
+    {
+      "id": "cp-001",
+      "source_offset": 11,
+      "target_offset": 11,
+      "source_epoch": 0,
+      "committed_at": "2026-12-05T01:00:00+08:00"
+    },
+    {
+      "id": "cp-001-copy",
+      "source_offset": 11,
+      "target_offset": 11,
+      "source_epoch": 0,
+      "committed_at": "2026-12-05T01:01:00+08:00"
+    },
+    {
+      "id": "cp-002-stale",
+      "source_offset": 12,
+      "target_offset": 14,
+      "source_epoch": 0,
+      "committed_at": "2026-12-05T01:10:00+08:00"
+    }
+  ],
+  "switch_events": [
+    {
+      "seq": 1,
+      "type": "leader_switch",
+      "at": "2026-12-05T01:05:00+08:00",
+      "old_epoch": 0,
+      "new_epoch": 1,
+      "switch_offset": 8,
+      "truncate_to": 8,
+      "mirror_detected": false,
+      "note": "模拟非干净选举：新 leader 日志截断到 offset 8，旧 epoch 的 8..10 记录丢失，offset 8/9 被新 epoch 记录复用；mirror 未更新 offset 映射"
+    }
+  ]
+}
